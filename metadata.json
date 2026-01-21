@@ -1,0 +1,9 @@
+
+{
+  "name": "AI Dev Productivity Landing Page",
+  "description": "A high-performance landing page showcasing how AI tools revolutionize website and app development through clean design and interactive AI demonstrations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
